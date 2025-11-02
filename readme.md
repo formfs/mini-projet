@@ -6,7 +6,7 @@ Réalisation d'un **mini projet** afin de livrer un [MVP](https://en.wikipedia.o
 
 ## Organisation du travail
 
-- Faire un **cahier des charges** , vous avez à disposition un [template de cachier des charges](./template_cachier_des_charges.md)
+- Faire un **cahier des charges** , vous avez à disposition un [template de cahier des charges](./template_cahier_des_charges.md)
 - Répartir les tâches (**Backend**, **Frontend**, **Documentation**)
 - Suivre et partager votre avancement avec **Git** (**GitHub** ou **GitLab** obligatoire, **commits** **fréquents**)
 - Points quotidiens (**stand-up,daily**) pour s'assurer que tout le monde avance 
@@ -21,7 +21,7 @@ Réalisation d'un **mini projet** afin de livrer un [MVP](https://en.wikipedia.o
 
 - **Le dépôt Git complet** (historique propre, organisé, **README** documenté). Un [template de README](./template_readme.md) est disponible
 - **Application fonctionnelle** (sur chaque poste des developpeurs, instructions d’installation précises)
-- **Cahier des charges** (voir [template de cachier des charges](./template_cachier_des_charges.md)).
+- **Cahier des charges** (voir [template de cahier des charges](./template_cahier_des_charges.md)).
 - **Schéma d’architecture** 
 - **Présentation avec slides** expliquant : projet, choix techniques, difficulté majeure rencontrée, leçons tirées
 - **Présentation orale** 
